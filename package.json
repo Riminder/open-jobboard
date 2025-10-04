@@ -67,5 +67,9 @@
   },
   "bugs": {
     "url": "https://github.com/gatsbyjs/gatsby/issues"
+  },
+  "overrides": {
+    "sharp": "^0.32.4",
+    "node-gyp": "^9.4.0"
   }
 }
